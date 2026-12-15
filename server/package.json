@@ -1,0 +1,32 @@
+{
+  "name": "smart-college-assistant-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Express API for Smart College Assistant",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed": "node scripts/seed.js",
+    "test": "node --test",
+    "check": "node --check src/server.js && node --check src/app.js && node --test"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.5",
+    "zod": "^4.1.12"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "allowScripts": {
+    "protobufjs@7.6.6": true
+  }
+}

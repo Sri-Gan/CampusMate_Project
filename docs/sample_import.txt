@@ -1,0 +1,9 @@
+Fourier Transform — Quick Revision
+
+The Fourier transform represents a time-domain signal in terms of its frequency components. It helps analyse the frequency content of non-periodic signals.
+
+The continuous-time Fourier transform of x(t) is X(jw) = integral from minus infinity to infinity of x(t) exp(-jwt) dt. The inverse transform reconstructs x(t) from X(jw).
+
+Linearity states that the transform of a weighted sum is the same weighted sum of the individual transforms. Time shifting in the time domain introduces a phase factor in the frequency domain. Frequency shifting in the time domain shifts the spectrum.
+
+The Fourier transform is useful in filtering, communication systems, spectrum analysis, and solving linear time-invariant system problems.
